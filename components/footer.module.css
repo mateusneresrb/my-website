@@ -1,0 +1,157 @@
+.footer {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#0b1220, #0b1220 45%, #07382f);
+  color: #d3dce8;
+  font: 500 16px/1.5 var(--font-main);
+}
+
+.footer svg {
+  position: absolute;
+  right: -30px;
+  width: min(820px, 70%);
+  opacity: 0.75;
+  bottom: 122px;
+}
+
+.footer > div {
+  position: relative;
+  max-width: 1216px;
+  margin: 0 auto;
+  padding: 110px 32px 28px;
+}
+
+.footer h2 {
+  margin: 0;
+  font-size: 92px;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  font-stretch: 112%;
+  font-weight: 800;
+  color: #fff;
+  max-width: 7ch;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.mail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 44px !important;
+}
+
+.address {
+  display: inline-flex;
+  align-items: center;
+  height: 54px;
+  padding: 0 24px;
+  border-radius: 10px;
+  font: 600 17px var(--font-main);
+  text-decoration: none;
+  background: #fff;
+  color: #0f172a;
+}
+
+.mail button {
+  display: inline-flex;
+  align-items: center;
+  height: 54px;
+  padding: 0 24px;
+  border-radius: 10px;
+  font: 600 17px var(--font-main);
+  text-decoration: none;
+  background: #16233a;
+  color: #fff;
+  border: 1px solid #4b5f7c;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 30px;
+  margin-top: 96px !important;
+  padding-top: 22px;
+  align-items: center;
+}
+
+.links a {
+  color: #fff;
+  text-underline-offset: 4px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.copyright {
+  margin-left: auto;
+}
+
+.footer a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.footer button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.car {
+  transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.car.moved {
+  transform: translate(140px, -73px);
+}
+
+.copy {
+  cursor: pointer;
+}
+
+.footer .credit {
+  margin-top: 14px;
+  font-size: 15px;
+  color: #d3dce8;
+}
+
+.credit a {
+  color: #fff;
+  text-underline-offset: 4px;
+  display: inline-block;
+  padding: 4px 0;
+}
+
+@media (max-width: 760px) {
+  .footer > div {
+    padding: 76px 20px 24px;
+  }
+
+  .footer h2 {
+    font-size: 58px;
+  }
+
+  .footer svg {
+    width: 130%;
+    right: -120px;
+    opacity: 0.4;
+    bottom: 218px;
+  }
+
+  .links {
+    margin-top: 166px !important;
+  }
+
+  .copyright {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .car {
+    transition: none;
+  }
+}

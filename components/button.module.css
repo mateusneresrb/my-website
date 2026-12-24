@@ -1,0 +1,40 @@
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 140px;
+  height: 50px;
+  padding: 0 24px;
+  border-radius: 10px;
+  font: 600 16px var(--font-main);
+  text-decoration: none;
+  color: #fff;
+  background: #1e293b;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    -7px 5px 20px rgba(239, 68, 68, 0.34),
+    0 8px 20px rgba(250, 204, 21, 0.4),
+    7px 5px 20px rgba(34, 197, 94, 0.36);
+  transition: transform 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 3px;
+}
+
+.button[data-tone="outline"] {
+  background: var(--color-card);
+  color: var(--color-ink);
+  border-color: var(--color-line);
+  box-shadow: none;
+}
+
+.button[data-tone="light"] {
+  background: #fff;
+  color: #0f172a;
+}

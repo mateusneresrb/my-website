@@ -39,3 +39,7 @@ amplifytools.xcconfig
 # Contentlayer
 .contentlayer
 warehouse
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

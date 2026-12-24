@@ -1,9 +1,0 @@
-# *
-User-agent: *
-Allow: /
-
-# Host
-Host: https://mateusneres.dev
-
-# Sitemaps
-Sitemap: https://mateusneres.dev/sitemap.xml

@@ -1,0 +1,41 @@
+.menu {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 14px 20px 28px;
+  border: 0;
+  border-bottom: 1.5px solid var(--color-line);
+  background: var(--color-bg);
+  font: 650 24px/1.2 var(--font-main);
+}
+
+.menu::backdrop {
+  background: rgba(6, 10, 20, 0.55);
+}
+
+.close {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  margin-left: auto;
+  border: 0;
+  background: none;
+  color: var(--color-text);
+}
+
+.menu nav {
+  display: grid;
+}
+
+.menu nav a {
+  padding: 16px 0;
+  border-bottom: 1.5px solid var(--color-line);
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.menu nav a:last-child {
+  border: 0;
+  color: var(--color-green);
+}
