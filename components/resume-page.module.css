@@ -1,0 +1,155 @@
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  gap: 80px;
+  align-items: center;
+  padding-top: 64px;
+}
+
+.intro h1 {
+  font-size: clamp(46px, 6vw, 86px);
+}
+
+.intro :global(.lead) {
+  margin-top: 20px;
+}
+
+.intro .portrait img {
+  height: 270px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  margin-top: 28px;
+}
+
+.link {
+  color: var(--color-green);
+  font-weight: 600;
+  text-underline-offset: 4px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.section h2 {
+  font-size: clamp(32px, 3.2vw, 44px);
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 230px;
+  gap: 64px;
+  padding-top: 110px;
+}
+
+.columns h2 {
+  font-size: clamp(32px, 3.2vw, 44px);
+  margin-bottom: 26px;
+}
+
+.sidebar {
+  position: sticky;
+  top: 32px;
+  align-self: start;
+  padding-top: 72px;
+}
+
+.sidebar nav {
+  display: grid;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.sidebar nav a {
+  color: var(--color-text);
+  text-decoration: none;
+  padding: 10px 0 10px 18px;
+  border-left: 3px solid var(--color-line);
+}
+
+.sidebar nav a[aria-current] {
+  color: var(--color-green);
+  border-color: #10b981;
+}
+
+.section {
+  padding-top: 110px;
+}
+
+.bottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 44px;
+  padding-top: 110px;
+  padding-bottom: 130px;
+}
+
+.bottom h2 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+
+.bottom h3 {
+  font-size: 19px;
+}
+
+.bottom li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.bottom li b {
+  color: var(--color-ink);
+}
+
+@media (max-width: 1000px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 760px) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+    padding-top: 36px;
+  }
+
+  .intro .portrait {
+    width: 150px;
+    margin: 8px 0 0 12px;
+    order: -1;
+  }
+
+  .intro .portrait img {
+    height: 165px;
+  }
+
+  .columns {
+    padding-top: 76px;
+  }
+
+  .section {
+    padding-top: 76px;
+  }
+
+  .bottom {
+    padding-top: 76px;
+    padding-bottom: 80px;
+  }
+}

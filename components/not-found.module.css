@@ -1,0 +1,15 @@
+.page {
+  display: grid;
+  align-content: center;
+  gap: 72px;
+  min-height: 100vh;
+  padding-block: 64px;
+}
+
+.page h2 {
+  font-size: 32px;
+}
+
+.page :global(.lead) {
+  margin: 14px 0 26px;
+}

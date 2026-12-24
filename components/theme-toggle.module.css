@@ -1,0 +1,11 @@
+.sun {
+  display: none;
+}
+
+[data-theme="dark"] .sun {
+  display: block;
+}
+
+[data-theme="dark"] .moon {
+  display: none;
+}

@@ -1,0 +1,17 @@
+export const site = {
+  name: "Mateus Neres",
+  fullName: "Mateus Neres de Souza",
+  url: "https://mateusneres.dev",
+  email: "contato@mateusneres.dev",
+  github: "https://github.com/mateusneresrb",
+  githubUser: "mateusneresrb",
+  linkedin: "https://www.linkedin.com/in/mateusneresrb/",
+  repository: "https://github.com/mateusneresrb/my-website",
+  originalDesign: "https://github.com/FelixTellmann/flext",
+  support: "https://www.buymeacoffee.com/mateusneresrb",
+  vdclip: "https://vdclip.com",
+  updatedAt: "2026-12-23",
+  birthDate: "2000-08-15",
+  firstCodeYear: 2015,
+  firstJobYear: 2016,
+};

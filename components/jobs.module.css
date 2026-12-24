@@ -1,0 +1,120 @@
+.current {
+  border-radius: 24px;
+  padding: 34px 36px;
+  color: #fff;
+  margin-bottom: 20px;
+  scroll-margin-top: 24px;
+}
+
+.current.vdclip {
+  background: var(--color-vdclip);
+}
+
+.current.pagbank {
+  background: var(--color-night);
+  border: 1px solid #2b3a55;
+  color: #d5deea;
+}
+
+.current header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.current header img {
+  border-radius: 10px;
+}
+
+.current h3 {
+  color: #fff;
+  font-size: 30px;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+
+.current header p {
+  font-weight: 600;
+  font-size: 16px;
+  margin-top: 4px;
+  color: #fff;
+}
+
+.current header .period {
+  margin-left: auto;
+  font-weight: 600;
+  color: #fff;
+}
+
+.current li {
+  padding: 12px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.stack {
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+.current .stack {
+  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  margin: 0;
+  padding-top: 14px;
+  color: #fff;
+}
+
+.past {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 28px;
+  padding: 26px 0;
+  border-bottom: 1.5px solid var(--color-line);
+  scroll-margin-top: 24px;
+}
+
+.past h3 {
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.dates {
+  font-weight: 600;
+  font-size: 15px;
+  padding-top: 4px;
+}
+
+.role {
+  font-weight: 600;
+  color: var(--color-ink);
+  margin: 3px 0 7px;
+}
+
+.past .stack {
+  color: var(--color-ink);
+}
+
+@media (max-width: 760px) {
+  .current {
+    padding: 24px;
+    border-radius: 20px;
+  }
+
+  .current header {
+    flex-wrap: wrap;
+  }
+
+  .current header .period {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .past {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+}

@@ -1,0 +1,120 @@
+.about {
+  padding-top: 150px;
+}
+
+.intro {
+  display: grid;
+  grid-template-columns: 350px minmax(0, 1fr);
+  gap: 92px;
+  align-items: center;
+}
+
+.years {
+  display: block;
+  font-size: clamp(84px, 10vw, 144px);
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+  font-weight: 850;
+  font-stretch: 112%;
+  color: var(--color-green);
+}
+
+.headline {
+  font-size: 19px;
+  font-weight: 600;
+  color: var(--color-ink);
+  margin: 10px 0 22px;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  margin-top: 22px;
+  font-weight: 550;
+}
+
+.facts b {
+  color: var(--color-ink);
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  margin-right: 7px;
+}
+
+.bars {
+  display: grid;
+  grid-template-columns: repeat(53, 1fr);
+  gap: 4px;
+  align-items: end;
+  height: 170px;
+}
+
+.bars i {
+  background: var(--color-bar);
+  border-radius: 4px 4px 0 0;
+}
+
+.bars i.peak {
+  background: var(--color-green);
+}
+
+.github {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 32px;
+  align-items: end;
+  margin-top: 64px;
+  padding-top: 26px;
+  border-top: 1.5px solid var(--color-line);
+}
+
+.github .bars {
+  height: 52px;
+  gap: 3px;
+}
+
+.github .bars i {
+  border-radius: 2px 2px 0 0;
+}
+
+.github p {
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+.github b {
+  color: var(--color-ink);
+}
+
+@media (max-width: 1180px) {
+  .intro {
+    gap: 56px;
+    grid-template-columns: 300px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .about {
+    padding-top: 100px;
+  }
+
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+  }
+
+  .bars {
+    gap: 2px;
+    height: 120px;
+  }
+
+  .github {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 48px;
+  }
+
+  .github .bars {
+    gap: 2px;
+  }
+}

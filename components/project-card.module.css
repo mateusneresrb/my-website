@@ -1,0 +1,147 @@
+.card {
+  width: 350px;
+  height: 484px;
+  flex: none;
+  border-radius: 20px;
+  color: #fff;
+  font-family: var(--font-main);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: transform 0.25s;
+}
+
+.card[data-tilt="a"] {
+  transform: rotate(-1.8deg);
+}
+
+.card[data-tilt="b"] {
+  transform: rotate(1.4deg) translateY(8px);
+}
+
+.card[data-tilt="c"] {
+  transform: rotate(-0.8deg) translateY(-5px);
+}
+
+.card:hover {
+  transform: rotate(0) translateY(-8px);
+}
+
+.card:focus-within {
+  transform: rotate(0) translateY(-8px);
+}
+
+.card[data-color="forest"] {
+  background: #14532d;
+}
+
+.card[data-color="teal"] {
+  background: #0b6157;
+}
+
+.card[data-color="plum"] {
+  background: #6b21a8;
+}
+
+.card[data-color="slate"] {
+  background: #334155;
+}
+
+.card[data-color="red"] {
+  background: #a61b2b;
+}
+
+.card[data-color="blue"] {
+  background: #1d4ed8;
+}
+
+.card[data-color="pink"] {
+  background: #9d1f63;
+}
+
+.image {
+  height: 236px;
+  padding: 14px 14px 0;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 0;
+  display: block;
+  border-radius: 10px;
+  background: #0f172a;
+}
+
+.body {
+  padding: 16px 22px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.card h3 {
+  font-size: 25px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 750;
+  margin: 0;
+  color: #fff;
+}
+
+.card p {
+  margin: 0;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-top: 8px !important;
+}
+
+.tech {
+  font-size: 14.5px;
+  line-height: 1.4;
+  font-weight: 600;
+  margin-top: 12px !important;
+  opacity: 0.92;
+}
+
+.card footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 600;
+  min-height: 44px;
+}
+
+.card footer a {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  text-underline-offset: 5px;
+}
+
+.card footer a:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.card[data-link="no"] footer a {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .card {
+    width: 296px;
+    height: 490px;
+  }
+
+  .image {
+    height: 200px;
+  }
+}

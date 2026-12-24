@@ -1,0 +1,43 @@
+.photo {
+  position: relative;
+  transform: rotate(-2.5deg);
+}
+
+.photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  z-index: -1;
+  transform: rotate(-6deg) translate(-8px, 6px);
+  background: var(--color-sheet1);
+}
+
+.photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  z-index: -1;
+  transform: rotate(7deg) translate(12px, 4px);
+  background: var(--color-sheet2);
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  object-position: 50% 20%;
+  border-radius: 20px;
+}
+
+@media (max-width: 760px) {
+  .photo {
+    margin: 0 26px 0 18px;
+  }
+
+  .photo img {
+    height: 330px;
+  }
+}

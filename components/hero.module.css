@@ -1,0 +1,416 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+  padding-top: 64px;
+  padding-bottom: 96px;
+}
+
+.location {
+  font-weight: 600;
+  color: var(--color-green);
+  margin-bottom: 12px;
+}
+
+.role {
+  display: block;
+}
+
+.hero :global(.lead) {
+  margin-top: 24px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.stage {
+  position: relative;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tags span {
+  padding: 5px 12px;
+  border-radius: 8px;
+  border: 1.5px solid;
+}
+
+.tagTraveler {
+  background: #d1fae5;
+  color: #065f46;
+  border-color: #6ee7b7;
+}
+
+.tagFitness {
+  background: #ffedd5;
+  color: #7c2d12;
+  border-color: #fdba74;
+}
+
+.tagCoffee {
+  background: #fce7f3;
+  color: #831843;
+  border-color: #f9a8d4;
+}
+
+.tagSpace {
+  background: #e2e8f0;
+  color: #1e293b;
+  border-color: #94a3b8;
+}
+
+[data-theme="dark"] .tagTraveler {
+  background: #065f46;
+  color: #d1fae5;
+}
+
+[data-theme="dark"] .tagFitness {
+  background: #7c2d12;
+  color: #ffedd5;
+}
+
+[data-theme="dark"] .tagCoffee {
+  background: #831843;
+  color: #fce7f3;
+}
+
+[data-theme="dark"] .tagSpace {
+  background: #334155;
+  color: #fff;
+}
+
+.windowShadow {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  background: var(--color-sheet1);
+  transform: rotate(4deg) translate(14px, 10px);
+}
+
+.window {
+  position: relative;
+  transform: rotate(1deg);
+  background: #0f172a;
+  border: 1px solid #3b4a63;
+  border-radius: 16px;
+  color: #e2e8f0;
+  overflow: hidden;
+}
+
+.titleBar {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  padding: 9px 10px 9px 18px;
+  border-bottom: 1px solid #22304a;
+  font: 400 14px var(--font-code);
+  color: #a3b1c6;
+}
+
+.titleBar u {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #4b5c77;
+}
+
+.titleBar span {
+  margin: 0 auto;
+}
+
+.run {
+  height: 40px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 9px;
+  background: #10b981;
+  color: #052e20;
+  font-weight: 750;
+  font-size: 15px;
+}
+
+.window pre {
+  margin: 0;
+  padding: 16px 0;
+  font: 400 15px/1.6 var(--font-code);
+  overflow-x: auto;
+}
+
+.window pre span {
+  display: block;
+  padding: 0 22px;
+  min-height: 1.6em;
+  transition: background 0.15s;
+}
+
+.window pre span.hit {
+  background: rgba(16, 185, 129, 0.24);
+}
+
+.window b {
+  color: #fb7ca0;
+  font-weight: 600;
+}
+
+.window i {
+  font-style: normal;
+  color: #4ade80;
+}
+
+.tabs {
+  display: flex;
+  border-top: 1px solid #22304a;
+  background: #0a101d;
+}
+
+.tabs button {
+  flex: 1;
+  height: 46px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: #a3b1c6;
+  font: 400 14px var(--font-code);
+}
+
+.tabs button[aria-pressed="true"] {
+  color: #fff;
+  border-color: #10b981;
+}
+
+.window pre.output {
+  background: #0a101d;
+  height: 182px;
+  font-size: 14px;
+  padding-top: 12px;
+}
+
+.output em {
+  font-style: normal;
+  color: #052e20;
+  background: #4ade80;
+  border-radius: 5px;
+  padding: 1px 7px;
+  font-weight: 600;
+}
+
+.profile {
+  position: relative;
+  margin: -46px 0 0 -44px;
+  width: 366px;
+  transform: rotate(-2.5deg);
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 24px 40px -22px rgba(15, 23, 42, 0.55);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.profile header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.profile header img {
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #10b981;
+}
+
+.profile strong {
+  display: block;
+  color: var(--color-ink);
+  font-size: 16px;
+}
+
+.profile header a {
+  margin-left: auto;
+  background: #0b6f63;
+  color: #fff;
+  border-radius: 99px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 0 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.profile p {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 6px 8px;
+  margin: 0 -8px;
+  border-radius: 8px;
+  color: var(--color-ink);
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.profile p.lit {
+  background: var(--color-sheet1);
+}
+
+.profile p img {
+  border-radius: 5px;
+}
+
+.pills {
+  position: absolute;
+  right: 4px;
+  bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.pills .pill {
+  text-decoration: none;
+  min-width: 44px;
+  justify-content: center;
+  height: 44px;
+  border-radius: 99px;
+  border: 1.5px solid var(--color-line);
+  background: var(--color-card);
+  color: var(--color-ink);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 0 16px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+@media (max-width: 1180px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 60px;
+  }
+
+  .stage {
+    max-width: 600px;
+  }
+
+  .profile {
+    margin-left: -6px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    gap: 44px;
+    padding-top: 36px;
+    padding-bottom: 64px;
+  }
+
+  .tags {
+    margin-left: 0;
+  }
+
+  .window {
+    transform: none;
+  }
+
+  .windowShadow {
+    transform: rotate(2deg) translate(4px, 6px);
+  }
+
+  .window pre {
+    font-size: 12px;
+  }
+
+  .window pre span {
+    padding: 0 14px;
+  }
+
+  .window pre.output {
+    font-size: 12px;
+    height: 176px;
+  }
+
+  .titleBar {
+    padding-left: 14px;
+    font-size: 12.5px;
+  }
+
+  .tabs button {
+    font-size: 12.5px;
+  }
+
+  .profile {
+    margin: -30px 10px 0;
+    width: auto;
+    transform: rotate(-1.2deg);
+  }
+
+  .pills {
+    position: static;
+    margin: 20px 0 0;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .profile {
+    margin-inline: 0;
+    padding: 16px 14px;
+  }
+
+  .profile header {
+    gap: 8px;
+    font-size: 13px;
+  }
+
+  .profile header img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .profile header a {
+    padding: 0 12px;
+  }
+}
+
+@media (max-width: 370px) {
+  .window .run {
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 13px;
+  }
+
+  .window .run ~ * {
+    letter-spacing: -0.02em;
+  }
+
+  .window span:not(pre span) {
+    letter-spacing: -0.02em;
+  }
+}
+
+.windowWrap {
+  position: relative;
+}
+
+.star {
+  color: #b7791f;
+}
+
+.heart {
+  color: #dc2626;
+}
